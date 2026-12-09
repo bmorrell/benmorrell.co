@@ -2137,6 +2137,36 @@ export const applications: Application[] = [
     coverLetter: "/letters/vertical-saas-cco.pdf",
     longWayRound: true,
   },
+  {
+    slug: "floatist-commercial",
+    company: "Floatist",
+    role: "Head of Commercial",
+    headline: "I have led sales in small software companies for seven years, and lived on a sailboat for four and a half of them.",
+    sub: "Before that I was VP Asia at Brightcove, with an ARR target and a team of 20+. Engineer by training. Based in Valencia and happy to travel for trade shows and customer visits.",
+    why: [
+      {
+        title: "An ARR target, and still closing",
+        body: "Brightcove's Asia office was 4 people and under $300K ARR when I joined. As VP I led a team of 20+ and we grew the region from ~$4M to ~$11.5M ARR at 120%+ of quota. I hunted the larger deals myself, and the volume deals ran at $10-25K a year.",
+      },
+      {
+        title: "A sales process the team can repeat",
+        body: "At Livepeer, a video infrastructure company with no repeatable sales motion, I led sales and GTM and built the process from scratch. That covered forecasting, deal/contracting cadence and team training, with the CRM as the frame of reference. At Brightcove 80% of our AE promotions were home-grown and turnover stayed under 10% a year.",
+      },
+      {
+        title: "Trade shows and outbound, without a big team",
+        body: "For BinaryTech, an IoT company of only 15 people, I opened Europe by working the trade shows and making the outbound approaches myself. That led to a reseller agreement with Roche Diagnostics, NHS sales and a ten-year contract with OLVG, a very large hospital group in Amsterdam.",
+      },
+    ],
+    differentiator:
+      "From 2019 we lived on a 40-foot sailboat for four and a half years and sailed about 6,000 nautical miles through nine countries, Croatia, Greece and Turkey included. I ran the business from the boat the whole way. I think that is where a lot of your customers work. The gap, said plainly: I have not sold to charter operators, and most of my buyers have been larger than an owner-run fleet. Yachting is new to me as a seller, however the boats, the marinas and the deal sizes are not.",
+    metrics: [
+      { value: "~$4M → ~$11.5M", label: "ARR, Brightcove Asia, as VP" },
+      { value: "$40K → $250K+", label: "average account value, grown with customer success" },
+      { value: "6,000 nm", label: "sailed across 9 countries, working throughout" },
+    ],
+    coverLetter: "/letters/floatist-commercial.pdf",
+    longWayRound: true,
+  },
 ];
 
 export function getApplication(slug: string): Application | undefined {
