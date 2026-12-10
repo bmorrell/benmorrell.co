@@ -17,6 +17,8 @@ const TITLE = `Ben Morrell - ${LINE}`;
 // One string to change when it stops being true. Matches the LinkedIn headline.
 const STATUS = "Capacity now";
 
+const CAL = "https://calendar.app.google/iqjAcuy1QEbffE686";
+
 // The only indexable route on the site. Everything else inherits noindex from
 // the root layout or sets it itself.
 export const metadata: Metadata = {
@@ -71,26 +73,52 @@ const WAYS = [
 ];
 
 // Each card carries one figure, and the figure is always in the story itself.
+// `way` ties the card to one of the four ways in. `outcome` is what changed,
+// `context` is who and how.
 const WORK = [
   {
+    way: "Partnerships",
     figure: "$80B",
     title: "A 15-person startup into an $80B channel",
-    body: "BinaryTech is an Australian IoT company of about 15 people. I went after the big diagnostics companies as partners, and Roche came first. It grew into an exclusive global agreement for Roche to resell through its own channel - 7 figures over a minimum of 3 years. It took working with 30+ people inside Roche.",
+    outcome:
+      "An exclusive global agreement for Roche to resell through its own channel - 7 figures over a minimum of 3 years.",
+    context:
+      "BinaryTech is an Australian IoT company of about 15 people. They brought me in to open Europe. It took working with 30+ people inside Roche.",
   },
   {
+    way: "Market entry",
     figure: "1200%",
     title: "Opening Asia Pacific from a written plan",
-    body: "Encoding.com is a video SaaS company in San Francisco with no presence in Asia Pacific. I wrote the market entry thesis, ran the first executive visit across four countries and picked up the BD from there. Qualified pipeline grew 1200% and they signed the largest system integrator in the region.",
+    outcome:
+      "Qualified pipeline grew 1200% and they signed the largest system integrator in the region.",
+    context:
+      "Encoding.com is a video SaaS company in San Francisco with no presence in Asia Pacific. I wrote the market entry thesis, ran the first executive visit across four countries and picked up the BD from there.",
   },
   {
+    way: "Partnerships",
     figure: "35%",
     title: "A partner channel that produced a third of the pipeline",
-    body: "As VP at Brightcove I led Asia from ~$4M to ~$11.5M ARR with a team of 20+. Part of how we got there was a partner channel - 15+ ISV and agency partners across the region. That channel drove 35% of the regional pipeline.",
+    outcome: "The partner channel drove 35% of the regional pipeline.",
+    context:
+      "As VP at Brightcove I led Asia from ~$4M to ~$11.5M ARR with a team of 20+. The channel was 15+ ISV and agency partners across the region.",
   },
   {
+    way: "AI",
     figure: "2x",
     title: "A quoting tool for a glass supplier",
-    body: "A UK supplier of glass balustrades was quoting by hand. I built a guided quote tool for their website in about a week. It saved the owner about 10 hours a week, the number of quotes going out tripled, and the whole business's revenue doubled within two months.",
+    outcome:
+      "The whole business's revenue doubled within two months, and the number of quotes going out tripled.",
+    context:
+      "A UK supplier of glass balustrades was quoting by hand. I built a guided quote tool for their website in about a week. It saved the owner about 10 hours a week.",
+  },
+  {
+    way: "Legacy",
+    figure: "8 weeks",
+    title: "A broadcaster's first all-IP Olympics",
+    outcome:
+      "I designed and delivered Nine Network's digital coverage of the Beijing 2008 Olympics on my own.",
+    context:
+      "It was their first all-IP Games, with 8 weeks on the ground and a deadline that could not move.",
   },
 ];
 
@@ -150,10 +178,15 @@ export default function HomePage() {
             Partnerships, market entry and AI for Seed to Series B tech. Fully remote.
           </p>
           <div className="bm-hero__cta">
-            <a className="bm-btn" href="mailto:hello@benmorrell.co">
-              {"Let's chat"}
+            <a className="bm-btn" href={CAL}>
+              Book a call
             </a>
           </div>
+          <p className="bm-small">
+            <a className="bm-link" href="mailto:hello@benmorrell.co">
+              or tell me what is stuck
+            </a>
+          </p>
         </div>
         {/* Head-and-shoulders portrait on the stone ground. */}
         <div className="bm-hero__portrait">
@@ -208,8 +241,10 @@ export default function HomePage() {
           {WORK.map((w) => (
             <article key={w.title} className="bm-workcard">
               <div className="bm-workcard__text">
+                <p className="bm-small bm-muted bm-workcard__way">{w.way}</p>
                 <h3 className="bm-title">{w.title}</h3>
-                <p className="bm-muted">{w.body}</p>
+                <p>{w.outcome}</p>
+                <p className="bm-small bm-muted">{w.context}</p>
               </div>
               <div className="bm-workcard__figure" aria-hidden="true">
                 {w.figure}
@@ -247,7 +282,7 @@ export default function HomePage() {
           <h2 className="bm-label">About</h2>
           <div>
             <p>
-              {"I've lived in APAC for 13 years, EMEA for 7 and consider myself culturally fluent. I love the diversity of the world and I'm comfortable working across timezones/countries/languages/cultures. I am a Dad of two, care deeply about the future and love getting stuck into difficult problems."}
+              {"I've lived in APAC for 13 years and EMEA for 7, and I'm comfortable working across timezones/countries/languages/cultures. I love the diversity of the world. I am a Dad of two, care deeply about the future and love getting stuck into difficult problems."}
             </p>
             {/* The long way round, short. Same words as components/LongWayRound.tsx. */}
             <div className="bm-boat">
@@ -268,7 +303,10 @@ export default function HomePage() {
       <section className="bm-wrap bm-section">
         <div className="bm-contact" id="contact">
           <h2 className="bm-display">{"It all starts with a message, let's chat."}</h2>
-          <a className="bm-btn" href="mailto:hello@benmorrell.co">
+          <a className="bm-btn" href={CAL}>
+            Book a call
+          </a>
+          <a className="bm-link bm-small" href="mailto:hello@benmorrell.co">
             hello@benmorrell.co
           </a>
           <a className="bm-link bm-small" href="https://linkedin.com/in/morrellbc">

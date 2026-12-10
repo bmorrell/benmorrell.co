@@ -136,3 +136,8 @@
 @media (max-width:900px){.bm-figs,.bm-steps--3{grid-template-columns:1fr}}
 @media (max-width:760px){.bm-rows li{grid-template-columns:1fr}}
 .bm-statement--long{font-size:clamp(21px,2.3vw,28px);line-height:1.35;letter-spacing:-.015em;max-width:34em}
+
+/* work card: way-in label above the title, outcome then context below it */
+.bm-workcard__way{margin-bottom:-8px}
+.bm-workcard__figure{white-space:nowrap;text-align:center}
+.bm-hero__cta+.bm-small{margin-top:4px}
