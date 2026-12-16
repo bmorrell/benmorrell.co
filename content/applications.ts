@@ -2243,7 +2243,7 @@ export const applications: Application[] = [
     metrics: [
       { value: "20", label: "satellite kits I built for news crews in disaster and conflict zones" },
       { value: "2x", label: "a UK glass supplier's revenue within two months of the quote tool I built" },
-      { value: "2-3 min", label: "from landing on site to filing live, with the kits I built" },
+      { value: "2-3 min", label: "for a news crew to be live on air after arriving in a disaster or conflict zone, using the satellite kits I built at Nine Network" },
     ],
   },
 ];
