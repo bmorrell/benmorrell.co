@@ -133,7 +133,7 @@ const STEPS = [
 const QUESTIONS = [
   {
     q: "Why part-time and embedded, vs a full-time hire?",
-    a: "Most companies between Seed and Series B have plenty of tech/commercial work and nobody with the cycles for it. A full-time senior hire is usually too early, or too slow. I can get going in a week or two.",
+    a: "Most teams have plenty of tech/commercial work and nobody with the cycles for it. A full-time senior hire is usually too early, or too slow. I can get going in a week or two.",
   },
   {
     q: "Are you an agency?",
@@ -211,13 +211,13 @@ export default function HomePage() {
       <section className="bm-wrap bm-section">
         <div className="bm-statement">
           <p>
-            I mostly work with founders, COOs and CROs at tech companies, usually somewhere
-            between Seed and Series B.
+            I&apos;m an engineer at heart. My whole career has been about translating what the
+            business or the user needs into technology, and being the user&apos;s biggest advocate
+            internally.
           </p>
           <p>
-            There is something commercial that needs a technical head on it (or the other way
-            round), nobody in the team has the time, and a full-time hire is either too early or
-            too slow.
+            I&apos;ve done that on the customer side, the systems integrator side and the vendor
+            side. These days I build the tools myself, with coding agents.
           </p>
         </div>
       </section>
