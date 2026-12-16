@@ -2172,15 +2172,15 @@ export const applications: Application[] = [
     company: "World Central Kitchen",
     role: "Product Builder, Response Technology",
     headline: "I build tools for people working in the field, and I have worked there myself.",
-    sub: "Engineer by training. I build software with coding agents every day and put it in front of the people who use it. Before that I spent 18 years deploying technology in the field across 15+ countries, on deadlines that do not move.",
+    sub: "I'm an engineer at heart, and I build software with coding agents every day. I have worked on the customer side, the systems integrator side and the vendor side, across 15+ countries. Throughout, the job has been translating what the user needs into technology and being their biggest advocate internally.",
     why: [
       {
         title: "A working field tool in three hours",
-        body: "For WCK's practical exercise I built a phone tool for a Distribution Lead in a hurricane response. Changes were arriving by WhatsApp and SMS in English and Spanish, and a missed closure message had cost 120 meals. The tool turns each message into a change the Lead approves, so there is one current plan, and HQ sees planned against delivered. It keeps working with no signal. Three hours, 33 commits, 57 tests and a decision log.",
+        body: "For WCK's practical exercise I built a phone tool for a Distribution Lead in a hurricane response. Changes were arriving by WhatsApp and SMS in English and Spanish, and a missed closure message had cost 120 meals. The tool turns each message into a change the Lead approves, so there is one current plan, and HQ sees planned against delivered. It works in English and Spanish and is built with offline capabilities. Three hours, 33 commits, 57 tests and a decision log.",
       },
       {
-        title: "Software that changed how a business ran",
-        body: "A UK glass supplier was working out every quote by hand. I sat with the owner, built a guided quote tool for the website in about a week and put it live. It saved the owner about 10 hours a week, the number of quotes going out tripled and the whole business's revenue doubled within two months.",
+        title: "An AI agent working alongside the team",
+        body: "Recently I completed an engagement where I built a trip-building platform as a proof of concept. A traveller builds a journey on the site, and the trip is published to a feed that an AI agent picks up over a REST API or MCP. The agent checks availability and prices and reports back to the team item by item. It has a back office, so the team can see and answer anything the agent could not.",
       },
       {
         title: "How I work with coding agents",
@@ -2242,7 +2242,7 @@ export const applications: Application[] = [
       "In October 2024 the DANA floods hit Valencia, where I live. Valencia lost many lives and what I saw moved me. Thousands of people got up and went without waiting for permission or for government, and I volunteered and went out to the affected zones myself. What I took from it was that organisation alone is not enough, you need a system. I had already directed my family and friends to donate to WCK, because the model put money into local farmers and restaurants and not just meals. Building the tools that make showing up count is the work I want to do.",
     metrics: [
       { value: "3 hours", label: "from brief to a working field tool, in WCK's practical exercise" },
-      { value: "2x", label: "a small business's revenue within two months of a tool I built" },
+      { value: "2x", label: "a UK glass supplier's revenue within two months of the quote tool I built" },
       { value: "2-3 min", label: "from landing on site to filing live, with the kits I built" },
     ],
     coverLetter: "/letters/wck-product-builder.pdf",
