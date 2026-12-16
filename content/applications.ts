@@ -2167,6 +2167,86 @@ export const applications: Application[] = [
     coverLetter: "/letters/floatist-commercial.pdf",
     longWayRound: true,
   },
+  {
+    slug: "wck-product-builder",
+    company: "World Central Kitchen",
+    role: "Product Builder, Response Technology",
+    headline: "I build tools for people working in the field, and I have worked there myself.",
+    sub: "Engineer by training. I build software with coding agents every day and put it in front of the people who use it. Before that I spent 18 years deploying technology in the field across 15+ countries, on deadlines that do not move.",
+    why: [
+      {
+        title: "A working field tool in three hours",
+        body: "For WCK's practical exercise I built a phone tool for a Distribution Lead in a hurricane response. Changes were arriving by WhatsApp and SMS in English and Spanish, and a missed closure message had cost 120 meals. The tool turns each message into a change the Lead approves, so there is one current plan, and HQ sees planned against delivered. It keeps working with no signal. Three hours, 33 commits, 57 tests and a decision log.",
+      },
+      {
+        title: "Software that changed how a business ran",
+        body: "A UK glass supplier was working out every quote by hand. I sat with the owner, built a guided quote tool for the website in about a week and put it live. It saved the owner about 10 hours a week, the number of quotes going out tripled and the whole business's revenue doubled within two months.",
+      },
+      {
+        title: "How I work with coding agents",
+        body: "I write the brief before any code and log each decision with its reason. I write the expected results before the build, then use a second model and a fresh session to review what the agent wrote. In the practical I logged seven agent mistakes and how each one was caught. I also build the small systems around the work, like a remote MCP server that lets an AI assistant read and write a shared wiki.",
+      },
+    ],
+    deployments: [
+      {
+        place: "Cameroon",
+        meta: "Satellite newsgathering",
+        detail: "There was no mobile signal at the site, but the BGAN got through. We were the only Australian network able to cover the story, because of the kit. The newsroom trusted it enough to run it live on the 6pm news, and then started promoting the technology on air.",
+      },
+      {
+        place: "Australia",
+        meta: "Outside broadcasts, twice a week",
+        detail: "Twice a week I was out at sports matches running the truck. Every one of them needed testing and support beforehand, and the equipment had to stay up once we were live. That is where I learnt operational resilience, in conditions that tested it properly.",
+      },
+      {
+        place: "Papua New Guinea",
+        meta: "Analogue to digital transition",
+        detail: "I spent a few weeks in Port Moresby delivering training, handover and support as a national broadcaster moved to digital. Security was a real concern and we had escorts to and from the station. The people there were welcoming and I learnt a lot about working with a team I had only just met.",
+      },
+      {
+        place: "Myanmar",
+        meta: "South-East Asia Games, 2013",
+        detail: "Weeks on site in the country's new capital delivering the Games broadcast. The infrastructure was difficult for a lot of reasons at once, and most of the job was working around it.",
+      },
+      {
+        place: "Malaysia",
+        meta: "National IPTV build",
+        detail: "A large project and weeks on site building an IPTV system for a national telco. Systems integration delivered in country, to a handover date that did not move.",
+      },
+      {
+        place: "Beijing",
+        meta: "Olympic Games, 2008",
+        detail: "I designed and delivered a national broadcaster's entire digital presence for the Games on my own. Eight weeks on the ground with a crew of 24, and the first time they had filed live and on demand over fibre.",
+      },
+      {
+        place: "Gallipoli, Bali and wildfire zones",
+        meta: "Field deployments",
+        detail: "The same kits went wherever the story was, including remote locations, fire grounds and commemorations on the other side of the world. That was the point of building them to be picked up and carried.",
+      },
+    ],
+    approach: [
+      {
+        title: "Start with the person using it",
+        body: "Field tools are used by tired people on small screens with poor connections. I would spend the first weeks with the responders who do the job today, and build against a real incident, the way the practical was built against the missed closure on Day 3.",
+      },
+      {
+        title: "Small bets inside the shared platform",
+        body: "Prototype in days on masked data, pilot with real users and a live fallback, then production. I would build inside the team's harness and templates, and keep a decision log so the Technical Lead and the other builders can see why each thing is the way it is.",
+      },
+      {
+        title: "Leave it so someone else can pick it up",
+        body: "The 20 satellite kits I built at Nine Network worked because none of them needed me. Same build every time, labelled parts and a written procedure. I hold software to the same test, with tests, a README and plain words on screen.",
+      },
+    ],
+    differentiator:
+      "In October 2024 the DANA floods hit Valencia, where I live. Valencia lost many lives and what I saw moved me. Thousands of people got up and went without waiting for permission or for government, and I volunteered and went out to the affected zones myself. What I took from it was that organisation alone is not enough, you need a system. I had already directed my family and friends to donate to WCK, because the model put money into local farmers and restaurants and not just meals. Building the tools that make showing up count is the work I want to do.",
+    metrics: [
+      { value: "3 hours", label: "from brief to a working field tool, in WCK's practical exercise" },
+      { value: "2x", label: "a small business's revenue within two months of a tool I built" },
+      { value: "2-3 min", label: "from landing on site to filing live, with the kits I built" },
+    ],
+    coverLetter: "/letters/wck-product-builder.pdf",
+  },
 ];
 
 export function getApplication(slug: string): Application | undefined {
