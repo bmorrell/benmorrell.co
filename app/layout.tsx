@@ -12,9 +12,9 @@ const hanken = Hanken_Grotesk({
 // Site-wide default. The root page (app/page.tsx) sets its own title, share card
 // and `index: true`; every per-role page sets its own title and inherits the
 // noindex below.
-const LINE = "Technical and commercial, in one person, in your team.";
+const LINE = "I build tools with the people who use them.";
 const SUB =
-  "I get the work done that nobody else has the cycles for. Engineer at heart, commercial for 12+ years.";
+  "Engineer at heart. Technical and commercial, in one person, in your team.";
 
 export const metadata: Metadata = {
   title: "Ben Morrell",

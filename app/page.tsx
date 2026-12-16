@@ -9,9 +9,9 @@ import "./home.css";
 // there first. Look: the Ben Morrell design system (styles in home.css, scoped
 // to .bm). The font is loaded once in the root layout.
 
-const LINE = "Technical and commercial, in one person, in your team.";
+const LINE = "I build tools with the people who use them.";
 const SUB =
-  "I get the work done that nobody else has the cycles for. Engineer at heart, commercial for 12+ years.";
+  "Engineer at heart. Technical and commercial, in one person, in your team.";
 const TITLE = `Ben Morrell - ${LINE}`;
 
 // One string to change when it stops being true. Matches the LinkedIn headline.
@@ -52,16 +52,8 @@ const NAMES = [
   "Nine Network",
 ];
 
-// Partnerships leads and gets the wide card.
+// AI leads and gets the wide card (reordered 2026-12-16).
 const WAYS = [
-  {
-    title: "Partnerships",
-    body: "If you need partnerships built but aren't ready for a full-time Head of Partnerships, I fill that role. Anything from building out the programme from scratch to finding the partners worth targeting, pitching them, getting the agreement signed and then managing them until they produce pipeline.",
-  },
-  {
-    title: "Commercial operations and market entry",
-    body: "Opening a new region, or getting the sales process into a state where you can forecast from it.",
-  },
   {
     title: "Getting things done with AI",
     body: "I'll work out with you where AI is worth it, then get on and do it as part of your team. To be clear - I'm not an agency and I don't outsource it.",
@@ -69,6 +61,14 @@ const WAYS = [
   {
     title: "Moving off legacy systems/processes",
     body: "An old system or a manual process that everyone knows needs replacing, and you want to move to a better state.",
+  },
+  {
+    title: "Partnerships",
+    body: "If you need partnerships built but aren't ready for a full-time Head of Partnerships, I fill that role. Anything from building out the programme from scratch to finding the partners worth targeting, pitching them, getting the agreement signed and then managing them until they produce pipeline.",
+  },
+  {
+    title: "Commercial operations and market entry",
+    body: "Opening a new region, or getting the sales process into a state where you can forecast from it.",
   },
 ];
 
@@ -168,14 +168,13 @@ export default function HomePage() {
 
       <section className="bm-wrap bm-hero">
         <div className="bm-hero__text">
-          {/* Same words as LINE. Split so it always breaks after the first comma, and
-              "in your team." never splits. */}
+          {/* Same words as LINE. Split so neither half breaks mid-phrase. */}
           <h1 className="bm-display bm-display--hero">
-            <span>Technical and commercial,</span> in one person, <span>in your team.</span>
+            <span>I build tools with</span> the people who use them.
           </h1>
           <p className="bm-lead">{SUB}</p>
           <p className="bm-small bm-muted">
-            Partnerships, market entry and AI for Seed to Series B tech. Fully remote.
+            AI, field technology and partnerships. Fully remote.
           </p>
           <div className="bm-hero__cta">
             <a className="bm-btn" href={CAL}>
