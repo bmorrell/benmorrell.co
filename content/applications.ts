@@ -2175,8 +2175,8 @@ export const applications: Application[] = [
     sub: "I'm an engineer at heart, and I build software with coding agents every day. I have worked on the customer side, the systems integrator side and the vendor side, across 15+ countries. Throughout, the job has been translating what the user needs into technology and being their biggest advocate internally.",
     why: [
       {
-        title: "A working field tool in three hours",
-        body: "For WCK's practical exercise I built a phone tool for a Distribution Lead in a hurricane response. Changes were arriving by WhatsApp and SMS in English and Spanish, and a missed closure message had cost 120 meals. The tool turns each message into a change the Lead approves, so there is one current plan, and HQ sees planned against delivered. It works in English and Spanish and is built with offline capabilities. Three hours, 33 commits, 57 tests and a decision log.",
+        title: "Software that changed how a business ran",
+        body: "I built a fully integrated self-service quote tool for a UK glass supplier. Customers build their own quote, and each one goes to the owner by email, WhatsApp and the CRM. It saved the owner about 10 hours a week, tripled the quotes going out and doubled revenue within two months.",
       },
       {
         title: "An AI agent working alongside the team",
@@ -2184,7 +2184,7 @@ export const applications: Application[] = [
       },
       {
         title: "How I work with coding agents",
-        body: "I write the brief before any code and log each decision with its reason. I write the expected results before the build, then use a second model and a fresh session to review what the agent wrote. In the practical I logged seven agent mistakes and how each one was caught. I also build the small systems around the work, like a remote MCP server that lets an AI assistant read and write a shared wiki.",
+        body: "I write the brief before any code and log each decision with its reason. I write the expected results before the build, then use a second model and a fresh session to review what the agent wrote. I also build the small systems around the work, like a remote MCP server that lets an AI assistant read and write a shared wiki.",
       },
     ],
     deployments: [
@@ -2227,7 +2227,7 @@ export const applications: Application[] = [
     approach: [
       {
         title: "Start with the person using it",
-        body: "Field tools are used by tired people on small screens with poor connections. I would spend the first weeks with the responders who do the job today, and build against a real incident, the way the practical was built against the missed closure on Day 3.",
+        body: "Field tools are used by tired people on small screens with poor connections. I would spend the first weeks with the responders who do the job today, and build against a real incident.",
       },
       {
         title: "Small bets inside the shared platform",
@@ -2241,11 +2241,10 @@ export const applications: Application[] = [
     differentiator:
       "In October 2024 the DANA floods hit Valencia, where I live. Valencia lost many lives and what I saw moved me. Thousands of people got up and went without waiting for permission or for government, and I volunteered and went out to the affected zones myself. What I took from it was that organisation alone is not enough, you need a system. I had already directed my family and friends to donate to WCK, because the model put money into local farmers and restaurants and not just meals. Building the tools that make showing up count is the work I want to do.",
     metrics: [
-      { value: "3 hours", label: "from brief to a working field tool, in WCK's practical exercise" },
+      { value: "20", label: "satellite kits I built for news crews in disaster and conflict zones" },
       { value: "2x", label: "a UK glass supplier's revenue within two months of the quote tool I built" },
       { value: "2-3 min", label: "from landing on site to filing live, with the kits I built" },
     ],
-    coverLetter: "/letters/wck-product-builder.pdf",
   },
 ];
 
